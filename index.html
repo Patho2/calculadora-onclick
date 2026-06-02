@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <video autoplay muted loop class="video-fondo">
+    <source src="video/fondo.mp4" type="video/mp4">
+  </video>
+
+  <div class="container">
+
+    <div class="display">
+      <div class="display-label">Calculadora</div>
+      <input type="text" id="resultado" readonly placeholder="0">
+    </div>
+
+    <div class="botones">
+
+      <button class="operador" onclick="limpiarPantalla()">AC</button>
+      <button class="operador" onclick="borrarUltimo()">←</button>
+      <button class="operador" onclick="porcentaje()">%</button>
+      <button class="operador operador-accion" onclick="division()">÷</button>
+
+      <button class="numero" onclick="agregarNumero('7')">7</button>
+      <button class="numero" onclick="agregarNumero('8')">8</button>
+      <button class="numero" onclick="agregarNumero('9')">9</button>
+      <button class="operador operador-accion" onclick="multiplicacion()">×</button>
+
+      <button class="numero" onclick="agregarNumero('4')">4</button>
+      <button class="numero" onclick="agregarNumero('5')">5</button>
+      <button class="numero" onclick="agregarNumero('6')">6</button>
+      <button class="operador operador-accion" onclick="resta()">−</button>
+
+      <button class="numero" onclick="agregarNumero('1')">1</button>
+      <button class="numero" onclick="agregarNumero('2')">2</button>
+      <button class="numero" onclick="agregarNumero('3')">3</button>
+      <button class="operador operador-accion" onclick="suma()">+</button>
+
+      <button class="numero btn-cero" onclick="agregarNumero('0')">0</button>
+      <button class="numero" onclick="agregarNumero('.')">.</button>
+      <button class="operador operador-igual" onclick="calcularResultado()">=</button>
+
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
